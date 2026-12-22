@@ -6,6 +6,20 @@
   <meta name="description" content="Academic website of Haozi Pan, Ph.D. student in Economics at CEMFI.">
   <title>Teaching | Haozi Pan</title>
   <link rel="stylesheet" href="style.css">
+  <style>
+    .teaching-group h2 { margin-bottom: 5px; }
+    .teaching-role { color: var(--muted); font-size: 15px; margin: 0 0 18px; }
+    .course-list { list-style: none; padding: 0; margin: 0; }
+    .course-list li {
+      display: grid; grid-template-columns: minmax(0, 1fr) max-content;
+      align-items: baseline; gap: 20px; padding: 5px 0;
+    }
+    .course-term { text-align: right; color: var(--muted); font-size: 15px; }
+    @media (max-width: 500px) {
+      .course-list li { grid-template-columns: 1fr; gap: 0; padding: 8px 0; }
+      .course-term { text-align: left; font-size: 14px; }
+    }
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -22,8 +36,23 @@
   <main class="container">
     <article class="page">
       <h1>Teaching</h1>
-      <section>
-        <p class="empty">Teaching information will be added here.</p>
+      <section class="teaching-group">
+        <h2>CEMFI</h2>
+        <p class="teaching-role">Teaching Assistant</p>
+        <ul class="course-list">
+          <li><span>Econometrics</span><span class="course-term">Winter 2025</span></li>
+        </ul>
+      </section>
+      <section class="teaching-group">
+        <h2>HSBC Business School, Peking University</h2>
+        <p class="teaching-role">Teaching Assistant · Graduate Courses</p>
+        <ul class="course-list">
+          <li><span>Advanced Statistics</span><span class="course-term">Fall 2021</span></li>
+          <li><span>Mathematics II</span><span class="course-term">Fall 2021, Fall 2022</span></li>
+          <li><span>Advanced Econometrics I</span><span class="course-term">Spring 2022</span></li>
+          <li><span>Advanced Econometrics II</span><span class="course-term">Fall 2022</span></li>
+          <li><span>Advanced Macroeconomics I</span><span class="course-term">Fall 2022</span></li>
+        </ul>
       </section>
     </article>
   </main>
@@ -32,4 +61,5 @@
   </footer>
 </body>
 </html>
+
 
