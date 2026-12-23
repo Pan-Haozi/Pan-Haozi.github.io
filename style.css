@@ -93,3 +93,17 @@ summary { color: var(--navy); cursor: pointer; font-size: 14px; }
         text-align: left;
     }
 }
+
+/* Academic profile links */
+.profile-links a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.profile-icon {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+    color: var(--navy);
+}
