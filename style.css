@@ -83,3 +83,13 @@ summary { color: var(--navy); cursor: pointer; font-size: 14px; }
 .contact-row { display: flex; align-items: flex-start; gap: 10px; }
 .contact-icon { width: 17px; height: 17px; flex: 0 0 17px; margin-top: 5px; color: var(--navy); }
 .contact-row > a, .contact-row > span { min-width: 0; overflow-wrap: anywhere; }
+
+.home-bio > p:not(.lead) {
+    text-align: justify;
+}
+
+@media (max-width: 700px) {
+    .home-bio > p:not(.lead) {
+        text-align: left;
+    }
+}
